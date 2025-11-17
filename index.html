@@ -1,0 +1,34 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <script src="https://cdn.jsdelivr.net/npm/eruda"></script>
+    <script src="https://cdn.jsdelivr.net/npm/opfs-tools-explorer"></script>
+    <script>
+      eruda.init();
+      OTExplorer.init();
+      console.log("test");
+    </script>
+
+    <div id="main-ui">
+      <div><span id="inner-span">Drag and drop folder here</span></div>
+    </div>
+    <div id="topbar-container"></div>
+    <div id="upload-button" class="custom-button">Upload</div>
+    <div id="explorer-button" class="custom-button">Files</div>
+    <div id="games-button" class="custom-button">Wip</div>
+
+    <script type="module" src="./script.js"></script>
+
+    <script>
+      navigator.serviceWorker
+        .register("sw.js", { type: "module" })
+        .then(() => {
+          console.log("registered");
+          // window.location.href = window.location.origin + "/test";
+        });
+    </script>
+  </body>
+</html>
